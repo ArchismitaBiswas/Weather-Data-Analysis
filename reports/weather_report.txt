@@ -1,0 +1,23 @@
+WEATHER DATA ANALYSIS REPORT
+
+Average Temperature: 29.51
+
+Highest Temperature: 38.0
+Lowest Temperature: 22.0
+
+MONTHLY RAINFALL
+
+Date
+1     73.302688
+2     74.184706
+3     74.444086
+4     69.562222
+5     75.431720
+6     74.613372
+7     74.829677
+8     76.521935
+9     74.306000
+10    78.774839
+11    83.286000
+12    70.765161
+Name: Rainfall, dtype: float64
